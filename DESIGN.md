@@ -53,4 +53,4 @@ No generic feature card row, gradient text, purple-blue gradients, arbitrary met
 
 2026-11-30 — Initial editorial portfolio and GitHub Pages preparation.
 2026-11-30 — Added authentic project case studies, sourced videos, and progression archive.
-2026-11-30 — Public edition uses a typographic monogram and LinkedIn contact until personal assets and email receive specific publication approval.
+2026-11-30 — The owner requested the portrait for the public site; the hero now shows it. The CV and personal email remain outside the public copy.
