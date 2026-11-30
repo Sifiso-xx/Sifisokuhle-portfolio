@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MentorTrack Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">Student success dashboard</p>
+        <h1>MentorTrack</h1>
+        <p>Track first-year mentoring sessions, risk signals, attendance, and follow-up priorities from one simple dashboard.</p>
+      </div>
+      <div class="hero-card">
+        <span>Priority this week</span>
+        <strong id="priorityCount">0</strong>
+        <p>students need follow-up</p>
+      </div>
+    </section>
+
+    <section class="toolbar" aria-label="Dashboard controls">
+      <label>
+        Search
+        <input id="searchInput" type="search" placeholder="Name or programme" />
+      </label>
+      <label>
+        Risk
+        <select id="riskFilter">
+          <option value="all">All risk levels</option>
+          <option value="High">High</option>
+          <option value="Medium">Medium</option>
+          <option value="Low">Low</option>
+        </select>
+      </label>
+    </section>
+
+    <section class="metrics" aria-label="Mentoring metrics">
+      <article><span>Total Students</span><strong id="totalStudents">0</strong></article>
+      <article><span>Average Attendance</span><strong id="averageAttendance">0%</strong></article>
+      <article><span>Sessions Logged</span><strong id="sessionsLogged">0</strong></article>
+      <article><span>High Risk</span><strong id="highRisk">0</strong></article>
+    </section>
+
+    <section class="grid">
+      <div class="panel">
+        <h2>Student List</h2>
+        <div id="studentList" class="student-list"></div>
+      </div>
+      <div class="panel">
+        <h2>Recent Sessions</h2>
+        <div id="sessionList" class="session-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

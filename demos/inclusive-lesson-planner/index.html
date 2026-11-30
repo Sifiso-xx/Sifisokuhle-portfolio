@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inclusive Lesson Planner</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="planner">
+    <section class="hero">
+      <p class="eyebrow">Inclusive edtech tool</p>
+      <h1>Inclusive Lesson Planner</h1>
+      <p>Create simple activity adaptations for preschool learners who need visual, sensory, communication, or routine support.</p>
+    </section>
+
+    <section class="workspace">
+      <form id="lessonForm" class="panel">
+        <h2>Lesson Details</h2>
+        <label>
+          Lesson topic
+          <input name="topic" value="Counting objects from 1 to 10" required />
+        </label>
+        <label>
+          Age group
+          <select name="age">
+            <option>3-4 years</option>
+            <option selected>4-5 years</option>
+            <option>5-6 years</option>
+          </select>
+        </label>
+        <label>
+          Language context
+          <input name="language" value="English and isiZulu" required />
+        </label>
+        <fieldset>
+          <legend>Support needs</legend>
+          <label><input type="checkbox" name="needs" value="visual" checked /> Visual support</label>
+          <label><input type="checkbox" name="needs" value="sensory" checked /> Sensory regulation</label>
+          <label><input type="checkbox" name="needs" value="communication" checked /> Communication support</label>
+          <label><input type="checkbox" name="needs" value="routine" /> Routine and transitions</label>
+        </fieldset>
+        <button type="submit">Generate Plan</button>
+      </form>
+
+      <section class="panel output" aria-live="polite">
+        <h2>Generated Support Plan</h2>
+        <div id="planOutput"></div>
+      </section>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
