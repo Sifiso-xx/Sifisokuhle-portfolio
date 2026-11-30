@@ -9,12 +9,12 @@ From this folder, run `python -m http.server 8000`, then open `http://localhost:
 ## Publish with GitHub Pages
 
 1. Use the public repository `Sifiso-xx/Sifisokuhle-portfolio`.
-2. Upload the **contents of this folder** to the repository root, including the `assets` and `demos` folders.
-3. In the repository, open **Settings → Pages**. Choose **Deploy from a branch**, branch `main`, folder `/ (root)`.
-4. Visit the URL shown by GitHub Pages after deployment. This repository uses `https://Sifiso-xx.github.io/Sifisokuhle-portfolio/`.
+2. In the repository, open **Settings → Pages**. Choose **Deploy from a branch**, branch `main`, folder `/ (root)`.
+3. Visit the URL shown by GitHub Pages after deployment. The expected URL is `https://Sifiso-xx.github.io/Sifisokuhle-portfolio/`.
 
 All asset and demo links are relative so the site works under a GitHub Pages project path. Keep private application documents outside this public repository. The CV, portrait, and personal email are withheld from this public copy pending explicit approval for their publication.
 
 ## Content notes
 
-Graph Route Finder, CleanLink, and the earlier Java/SQL projects have confirmed public GitHub repositories. BuyBetter SA has a separate sanitized public repository. AllMinds was found locally and remains unlinked because it is a team project. AllMinds is a team project, labelled as such. The two YouTube links came from the supplied PDF portfolio and Graph Route Finder README; their playback was not independently verified. Project visuals are CSS illustrations or local branding rather than screenshots of deployed applications. Review all personal details and the bundled CV before publishing.
+Graph Route Finder, CleanLink, and the earlier Java/SQL projects have confirmed public GitHub repositories. BuyBetter SA has a separate sanitized public repository. AllMinds was found locally, is labelled as a team project, and remains unlinked. The two YouTube links came from the supplied PDF portfolio and Graph Route Finder README; their playback was not independently verified. Project visuals are CSS illustrations or local branding rather than screenshots of deployed applications.
+
